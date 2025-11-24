@@ -1,0 +1,13 @@
+torch
+torchvision
+torchaudio
+pandas
+matplotlib
+opencv-python
+scikit-image
+imgaug
+tensorflow
+keras
+h5py
+ipython
+
